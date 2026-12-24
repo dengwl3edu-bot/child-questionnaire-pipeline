@@ -1,0 +1,15 @@
+row,child_id,check,column,value,detail
+114,SYN_115,duplicate_id,child_id,SYN_115,child_id appears more than once; resolve by hand
+200,SYN_115,duplicate_id,child_id,SYN_115,child_id appears more than once; resolve by hand
+108,SYN_109,item_out_of_range,ESC_5,7.0,legal values 0-3; excluded from scoring
+76,SYN_077,item_out_of_range,ESC_6,9.0,legal values 0-3; excluded from scoring
+133,SYN_134,item_out_of_range,ESC_9,-1.0,legal values 0-3; excluded from scoring
+125,SYN_126,too_many_missing,ESC_Communication,3,3 of 6 items missing; limit 2
+102,SYN_103,item_out_of_range,EDB_7,99.0,legal values 1-5; excluded from scoring
+45,SYN_046,item_out_of_range,EDB_9,12.0,legal values 1-5; excluded from scoring
+95,SYN_096,item_out_of_range,EDB_10,66.0,legal values 1-5; excluded from scoring
+42,SYN_043,too_many_missing,EDB_Routine,2,2 of 5 items missing; limit 1
+22,SYN_023,too_many_missing,EDB_Regulation,2,2 of 5 items missing; limit 1
+47,SYN_048,too_many_missing,EDB_Regulation,2,2 of 5 items missing; limit 1
+112,SYN_113,too_many_missing,EDB_Regulation,2,2 of 5 items missing; limit 1
+171,SYN_172,too_many_missing,EDB_Regulation,2,2 of 5 items missing; limit 1

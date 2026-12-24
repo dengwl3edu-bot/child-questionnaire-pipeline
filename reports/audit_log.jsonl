@@ -1,0 +1,1 @@
+{"timestamp_utc": "2026-12-24T03:22:42+00:00", "input_file": "data/synthetic/raw.csv", "input_sha256": "029850294b310a450fadb046d89dd504f442df0357232e6cf6f146ed78bc8cc1", "n_rows": 201, "n_flags": 14, "flags_by_check": {"item_out_of_range": 6, "too_many_missing": 6, "duplicate_id": 2}, "python": "3.12.14", "pandas": "3.0.6", "numpy": "2.5.3"}
